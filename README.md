@@ -1,2 +1,4 @@
-# clc.py
-# CaLCulator - Simple CLI-based calculator
+# [clc]
+## [Command-Line-Calculator]
+## [CLC] - Simple name, simple tool
+### === //\\// ===
